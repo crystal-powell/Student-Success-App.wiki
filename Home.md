@@ -16,3 +16,48 @@ GitHub
 MIT App Inventor for prototyping
 **Problem Solved:**
 Helps students stay organized and improve time management.
+</> Markdown
+##Hand-Drawn Wireframes
+
+### App Overview
+<img width="4080" height="3072" alt="wireframe overview" src="https://github.com/user-attachments/assets/2225cb95-a478-49e8-8d83-30549ec6557a" />
+
+###Login Screen
+<img width="4080" height="3072" alt="1  Log In Screen" src="https://github.com/user-attachments/assets/96d01119-a189-4c40-989b-8efbbaa8bfcd" />
+
+### Dashboard Screen
+<img width="4080" height="3072" alt="2  Dashboard Home Screen" src="https://github.com/user-attachments/assets/48a0a318-adcd
+
+### Assignments Screen
+<img width="4080" height="3072" alt="3  Assignments" src="https://github.com/user-attachments/assets/9f1090b9-197b-46b7-8ed8-36c9ebf73128" />
+
+### Calendar Screen
+<img width="4080" height="3072" alt="4  Calendar" src="https://github.com/user-attachments/assets/53f10787-027d-43c3-8f42-3dfc4019b074" />
+
+### Progress Screen
+<img width="4080" height="3072" alt="5  Progress" src="https://github.com/user-attachments/assets/fbdbe8bb-577c-4cc8-8f2d-12c9e5539581" />
+
+</> Markdown
+## Digital Wireframes
+
+### Login Screen
+<img width="400" height="800" alt="1  Digital Log In Screen" src="https://github.com/user-attachments/assets/f5740c42-9c73-4d80-ab14-c12777b16291" />
+
+### Dashboard Screen
+<img width="400" height="800" alt="2   Digital Dashboard Home Screen" src="https://github.com/user-attachments/assets/1b8c9300-9c7f-4082-afec-6d54c45cd499" />
+
+### Assignments Screen
+<img width="400" height="800" alt="3  Digital Assignments" src="https://github.com/user-attachments/assets/9eddcbf2-bc34-4743-88e3-f9feb6d25e1c" />
+
+### Calendar Screen
+<img width="400" height="800" alt="4  Digital Calendar" src="https://github.com/user-attachments/assets/419f6c92-927f-4504-a77d-741ef13f0b20" />
+
+### Progress Screen
+<img width="400" height="800" alt="5  Digital Progress Screen" src="https://github.com/user-attachments/assets/7669eab4-acc8-4263-abc3-e475bbf0bb72" />
+
+
+
+
+
+
+
