@@ -16,17 +16,17 @@ GitHub
 MIT App Inventor for prototyping
 **Problem Solved:**
 Helps students stay organized and improve time management.
-</> Markdown
-##Hand-Drawn Wireframes
+
+## Hand-Drawn Wireframes
 
 ### App Overview
 <img width="4080" height="3072" alt="wireframe overview" src="https://github.com/user-attachments/assets/2225cb95-a478-49e8-8d83-30549ec6557a" />
 
-###Login Screen
+### Login Screen
 <img width="4080" height="3072" alt="1  Log In Screen" src="https://github.com/user-attachments/assets/96d01119-a189-4c40-989b-8efbbaa8bfcd" />
 
 ### Dashboard Screen
-<img width="4080" height="3072" alt="2  Dashboard Home Screen" src="https://github.com/user-attachments/assets/48a0a318-adcd
+<img width="4080" height="3072" alt="2  Dashboard Home Screen" src="https://github.com/user-attachments/assets/bb607d0d-107f-440c-a978-7eb7c57db7f2" />
 
 ### Assignments Screen
 <img width="4080" height="3072" alt="3  Assignments" src="https://github.com/user-attachments/assets/9f1090b9-197b-46b7-8ed8-36c9ebf73128" />
@@ -37,7 +37,7 @@ Helps students stay organized and improve time management.
 ### Progress Screen
 <img width="4080" height="3072" alt="5  Progress" src="https://github.com/user-attachments/assets/fbdbe8bb-577c-4cc8-8f2d-12c9e5539581" />
 
-</> Markdown
+
 ## Digital Wireframes
 
 ### Login Screen
