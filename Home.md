@@ -1,11 +1,11 @@
 # Student Success & Study Planner App
 
-Welcome to the Student Success & Study Planner App Wiki!
+Welcome to the Student Success & Study Planner App Wiki. This wiki documents the design, development, and features of the application.
 
 **Mission Statement:** Don't stress—step by step, we help you manage success.
 
 ## Purpose
-Help students manage assignments and deadlines.
+Help students manage assignments, deadlines, and study goals in one centralized application.
 
 ## Features
 - Calendar integration
@@ -59,6 +59,17 @@ Helps students stay organized and improve time management.
 
 ### Progress Screen
 <img width="400" height="800" alt="5  Digital Progress Screen" src="https://github.com/user-attachments/assets/7669eab4-acc8-4263-abc3-e475bbf0bb72" />
+
+## SMS Messaging in Android
+
+### What is SMS?
+SMS (Short Message Service) allows mobile devices to send and receive text messages.
+
+### Why is SMS Important?
+SMS can be used to deliver reminders, notifications, verification codes, and alerts to users.
+
+### SMS in the Student Success & Study Planner App
+SMS could be used to send reminders about assignments, upcoming exams, and study sessions. Since many students check their phones regularly, text message reminders could help students stay organized and avoid missing important deadlines.
 
 
 
